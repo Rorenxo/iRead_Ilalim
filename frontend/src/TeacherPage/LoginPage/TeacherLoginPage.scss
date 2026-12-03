@@ -1,0 +1,50 @@
+
+.teacher-login-root {
+    background: linear-gradient(180deg, #8fd3ff 0%, #63b3ff 50%, #3a7bd5 100%) !important;
+}
+
+.teacher-login-root .student-login-title {
+    color: #1d4ed8;
+    text-shadow: 3px 3px 0 #bfdbfe;
+}
+
+.teacher-login-root .teacher-login-icon {
+    margin-bottom: 2px;
+}
+
+.teacher-login-root .teacher-login-brand {
+    margin-bottom: 8px;
+    font-size: 1.1rem;
+    font-weight: 900;
+    letter-spacing: 0.08em;
+    color: #111827;
+}
+
+.teacher-login-root .student-login-card {
+    border-color: #2563eb;
+}
+
+.teacher-login-root .student-login-card::before {
+    border-color: rgba(37, 99, 235, 0.35);
+}
+
+.teacher-login-root .student-login-subtitle,
+.teacher-login-root .student-login-label,
+.teacher-login-root .student-login-back {
+    color: #1e40af;
+}
+
+.teacher-login-root .student-login-input {
+    border-color: #93c5fd;
+    background: #f8fbff;
+}
+
+.teacher-login-root .student-login-input:focus {
+    border-color: #2563eb;
+}
+
+.teacher-login-root .student-login-button {
+    background: linear-gradient(135deg, #2563eb, #1e40af);
+    border-color: #93c5fd;
+    box-shadow: 0 9px 0 #1e3a8a;
+}
